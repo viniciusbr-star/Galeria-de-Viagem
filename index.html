@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Explorer Log</title>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>🌍 Explorer Log</h1>
+        <p>Registre suas Aventuras!!</p>
+      </header>
+
+      <div class="form-card">
+        <input type="text" id="ipt-url" placeholder="URL da Imagem (ou use a câmera abaixo)" />
+        <input type="text" id="ipt-legenda" placeholder="Onde você estava?" />
+  
+        <div class="row">
+            <input type="number" id="ipt-lat" placeholder="Latitude"  />
+            <input type="number" id="ipt-lon" placeholder="Longitude"  />
+            <button id="btn-localizacao">📍 Obter GPS</button>
+        </div>
+
+  <div class="camera-container" style="text-align: center; margin: 10px 0;">
+    <video id="webcam" autoplay playsinline style="width: 100%; max-width: 300px; border-radius: 8px; background: #000;"></video>
+    <canvas id="canvas" style="display: none"></canvas>
+    <br>
+    <button id="btn-capturar" style="background: #10b981; margin-top: 5px;">📸 Tirar Foto da Câmera</button>
+  </div>
+
+  <button id="btn-adicionar">Adicionar ao Mural</button>
+</div>
+
+      </div>
+      <!-- Galeria -->
+      <div class="grid-galeria" id="galeria">
+        <!-- Os cards serão injetados aqui -->
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
